@@ -5,7 +5,7 @@
 <div align="center">
   
 <!-- ![Static Badge](https://img.shields.io/badge/Samuel_Lopes-2024-c0c0c0?style=for-the-badge&labelColor=00aaff) -->
-![Copyright](https://img.shields.io/badge/Samuel_Lopes-%C2%A9_2025-2299dd?style=for-the-badge)
+![Copyright](https://img.shields.io/badge/Samuel_Lopes-%C2%A9_2026-2299dd?style=for-the-badge)
 
 </div>
 
